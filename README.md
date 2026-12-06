@@ -1,6 +1,6 @@
 ## Hi, I'm Anuja
 
-B.Tech Computer Science student at **Chinmaya Vishwa Vidyapeeth**, Kerala. I learn by building things across **software development, AI/ML and cybersecurity**.
+B.Tech Computer Science student at **Chinmaya Vishwa Vidyapeeth**, Kerala. I build things across **web development, AI/ML and cybersecurity**, from full-stack apps to AI systems.
 
 - Currently building **Pattern CAD**, an AI system that turns a plain-language garment description into real, measured sewing patterns
 - Learning more about generative AI, computational geometry and LLM security
@@ -12,9 +12,9 @@ B.Tech Computer Science student at **Chinmaya Vishwa Vidyapeeth**, Kerala. I lea
 
 ---
 
-### What I'm working on: Pattern CAD
+### What I'm working on: [Pattern CAD](https://github.com/anuja-snair/Pattern-CAD)
 
-**AI-generated 2D garment sewing patterns from a simple description.** *Working prototype, in active development.*
+**AI-generated 2D garment sewing patterns from a simple description.** *Working prototype, in active development.* · [View the repo](https://github.com/anuja-snair/Pattern-CAD)
 
 You describe a garment in plain language and add your body measurements and a reference photo. Pattern CAD then generates the actual pattern pieces, not just a picture of the garment, with accurate dimensions, curves, darts, notches and seam allowances.
 
@@ -33,7 +33,7 @@ You describe a garment in plain language and add your body measurements and a re
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**SecurePrompt AI**](https://github.com/anuja-snair/LLM-Proxy) | A FastAPI gateway that checks every prompt in four stages (regex rules, ML classifier, embedding similarity, LLM-as-judge), then blocks, cleans or allows it | Python, FastAPI, ML |
+| [**SecurePrompt AI**](https://github.com/anuja-snair/SecurePrompt-AI) | A FastAPI gateway that checks every prompt in four stages (regex rules, ML classifier, embedding similarity, LLM-as-judge), then blocks, cleans or allows it | Python, FastAPI, ML |
 | [**BriefReady**](https://github.com/anuja-snair/Brief-Ready) · [Live demo](https://brief-ready-orcin.vercel.app) | Turns a client's vague project request into a clear brief, marking each point Confirmed, Unclear, Missing or Assumed | TypeScript |
 | [**Potato Blight Detection**](https://github.com/anuja-snair/Potato-Blight-Detection) | Identifies early blight, late blight or healthy potato leaves with **98.72% test accuracy**, small enough to run on edge devices | Python, MobileNetV2, Jupyter |
 | [**Shop Billing App**](https://github.com/anuja-snair/receipt-generator) | Offline billing for a small shop: GST-ready one-page A4 invoices, stock tracking and reports | Python, Flask, SQLite |
@@ -43,12 +43,4 @@ You describe a garment in plain language and add your body measurements and a re
 ### Tech I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rus
